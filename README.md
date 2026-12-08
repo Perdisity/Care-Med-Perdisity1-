@@ -88,4 +88,4 @@ This means the script will execute automatically every single day at 12:00 AM.
 To run the automated business-rule and security test suite:
 ```bash
 pytest -q
-<!-- telemetry: 2026-12-08T02:19:28Z id: 4b9fe3b9-9194-4367-8c5c-82d4a491614d -->
+<!-- telemetry: 2026-12-08T02:19:33Z id: 00ce5f03-193a-4b59-9832-2a306e988c78 -->
